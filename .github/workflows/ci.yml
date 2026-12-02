@@ -1,0 +1,27 @@
+name: CI
+on: [push, pull_request]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: tempo
+          POSTGRES_PASSWORD: tempo
+          POSTGRES_DB: tempo
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U tempo"
+          --health-interval 2s --health-timeout 3s --health-retries 15
+    env:
+      TEMPO_TEST_DATABASE_URL: postgres://tempo:tempo@localhost:5432/tempo?sslmode=disable
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.22"
+      - run: test -z "$(gofmt -l .)"
+      - run: go vet ./...
+      - run: go test ./... -count=1 -race

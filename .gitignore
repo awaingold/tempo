@@ -1,0 +1,5 @@
+*.test
+*.out
+/bin/
+.env
+.DS_Store

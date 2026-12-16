@@ -1,4 +1,4 @@
-module github.com/yourname/tempo
+module github.com/awaingold/tempo
 
 go 1.22
 

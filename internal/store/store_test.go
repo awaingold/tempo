@@ -8,8 +8,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/yourname/tempo/internal/store"
-	"github.com/yourname/tempo/internal/testdb"
+	"github.com/awaingold/tempo/internal/store"
+	"github.com/awaingold/tempo/internal/testdb"
 )
 
 func newStore(t *testing.T) (*store.Store, func(suffix string) string) {

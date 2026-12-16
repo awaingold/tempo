@@ -6,7 +6,7 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"github.com/yourname/tempo/internal/store"
+	"github.com/awaingold/tempo/internal/store"
 )
 
 // EventStore is what the runner needs from persistence: read a run's history,

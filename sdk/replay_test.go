@@ -10,9 +10,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/yourname/tempo/internal/store"
-	"github.com/yourname/tempo/internal/testdb"
-	tempo "github.com/yourname/tempo/sdk"
+	"github.com/awaingold/tempo/internal/store"
+	"github.com/awaingold/tempo/internal/testdb"
+	tempo "github.com/awaingold/tempo/sdk"
 )
 
 // ---------------------------------------------------------------------------

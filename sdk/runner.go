@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"runtime/debug"
 
-	"github.com/yourname/tempo/internal/store"
+	"github.com/awaingold/tempo/internal/store"
 )
 
 // ErrUnknownWorkflow: the run's workflow type isn't registered in this process.

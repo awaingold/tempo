@@ -8,7 +8,7 @@ import (
 
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	"github.com/yourname/tempo/internal/store"
+	"github.com/awaingold/tempo/internal/store"
 )
 
 const envVar = "TEMPO_TEST_DATABASE_URL"
